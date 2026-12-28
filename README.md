@@ -1,5 +1,26 @@
 # E-commerce Sales Analysis
 
+## Problem, solution & my contribution
+
+### Problem
+Retail transaction data contains useful signals about sales, profit, customer segments, products, discounts, and shipping. Looking at raw rows alone makes it difficult to spot patterns or turn the data into business questions.
+
+### Solution
+I used the Sample Superstore dataset to explore the data with Python notebooks and create visual analysis that makes business measures easier to inspect.
+
+### What I implemented
+- Loaded the CSV dataset into pandas for notebook-based analysis.
+- Explored order, customer, geographic, product, sales, discount, and profit fields.
+- Used Python's data-analysis and visualization ecosystem, including Plotly, to examine the dataset.
+- Organized the work into Jupyter notebooks and supporting question/answer artifacts.
+
+### Engineering considerations
+The notebook workflow relies on the source CSV being available at the expected path and uses a specified text encoding. Reproducible analysis therefore depends on keeping the dataset and notebook environment aligned.
+
+### Value demonstrated
+This project demonstrates a practical analytics workflow: working with a business dataset, exploring relevant measures, and using visualizations to support data-driven discussion. It does not claim a quantified business improvement or a production dashboard.
+
+
 A Jupyter Notebook project exploring the Sample Superstore retail dataset. The analysis uses Python data tools to inspect order-level data and build interactive visualizations around sales, profit, products, customers, and shipping.
 
 ## Dataset
